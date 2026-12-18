@@ -11,3 +11,18 @@ Open index.html locally in a modern browser, or use the link above. No installat
 Use a decimal point or comma without grouping separators. Durations round up to whole seconds and required Mbps rounds up to three decimal places. The comparison shows days (d) and HH:MM:SS.
 
 Murad Adnan Khayoon · مراد عدنان خيون
+
+## Example Calculations
+
+| File Size | Transfer Speed | Estimated Time |
+|---|---|---|
+| 1 GB | 100 Mbps | 1 min 20 sec |
+| 10 GB | 500 Mbps | 2 min 40 sec |
+| 100 GB | 1 Gbps | 13 min 20 sec |
+
+These estimates assume decimal units and 100% utilization.
+
+## أمثلة عمليةs
+
+توضح الأمثلة أعلاه الزمن النظري لنقل الملفات.
+قد يزداد الزمن الفعلي بسبب انخفاض كفاءة الاتصال.
