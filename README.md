@@ -11,3 +11,13 @@ Open index.html locally in a modern browser, or use the link above. No installat
 Use a decimal point or comma without grouping separators. Durations round up to whole seconds and required Mbps rounds up to three decimal places. The comparison shows days (d) and HH:MM:SS.
 
 Murad Adnan Khayoon · مراد عدنان خيون
+
+## Privacy
+
+TransferClock runs locally in your browser.
+Selected files are never uploaded to a server.
+
+## الخصوصية
+
+يعمل التطبيق محليًا داخل متصفحك،
+ولا تُرفع الملفات المحددة إلى أي خادم.
